@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and caches
+*.log
+.cache/
+.pytest_cache/
+
+# Large model artifacts (uncomment if not versioning)
+# *.h5
+# *.keras
+
+# Generated outputs
+results/figures/*.png.tmp

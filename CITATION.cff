@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this work in academic research, please cite the paper below."
+title: "AgenticFed-X: A Robust, Explainable and Threat-Aware Federated Machine Learning Framework for Adaptive and Intelligent Cybersecurity Defense"
+authors:
+  - family-names: "Das"
+    given-names: "Abhay Kumar"
+    affiliation: "Department of Computer Science, Silicon University, Bhubaneswar, India"
+    email: "cen.23bcei06@silicon.ac.in"
+  - family-names: "Padhiary"
+    given-names: "Muskan"
+    affiliation: "Department of Computer Science, Silicon University, Bhubaneswar, India"
+    email: "cst.23bctc47@silicon.ac.in"
+year: 2025
+keywords:
+  - "Federated Learning"
+  - "Adversarial Machine Learning"
+  - "Explainable Artificial Intelligence"
+  - "Reinforcement Learning"
+  - "Cybersecurity Threat Intelligence"
+  - "UNSW-NB15"
+license: MIT
+repository-code: "https://github.com/<your-handle>/AgenticFed-X"
+abstract: >
+  AgenticFed-X is a robust, explainable, and threat-aware federated machine
+  learning framework that integrates Convolutional Neural Networks, FGSM-based
+  adversarial training, weighted threat scoring, SHAP/permutation-based
+  explainability, and an optional reinforcement-learning-guided client
+  selection mechanism for adaptive cybersecurity defense.
+preferred-citation:
+  type: conference-paper
+  title: "AgenticFed-X: A Robust, Explainable and Threat-Aware Federated Machine Learning Framework for Adaptive and Intelligent Cybersecurity Defense"
+  authors:
+    - family-names: "Das"
+      given-names: "Abhay Kumar"
+    - family-names: "Padhiary"
+      given-names: "Muskan"
+  year: 2025
